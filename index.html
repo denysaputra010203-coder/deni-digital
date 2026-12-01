@@ -1,181 +1,104 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#100b25">
-<meta name="description" content="DENZ STORE - Digital products, trading education, and international career resources by Deni Saputra.">
-<title>DENZ STORE | Your Digital Business Starts Here</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0b0c">
+<meta name="description" content="DENZ.STORE — freelance, produk digital, pelatihan perhotelan dan kapal pesiar.">
+<title>DENZ.STORE — Build Your Future</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:#0c091b;color:#fff;line-height:1.6}
-a{text-decoration:none;color:inherit}
-.container{width:min(1100px,90%);margin:auto}
-header{padding:20px 0;border-bottom:1px solid #ffffff15;background:#100b25}
-nav{display:flex;align-items:center;justify-content:space-between;gap:15px}
-.logo{font-size:23px;font-weight:900;letter-spacing:1px}
-.logo span{color:#a879ff}
-.links{display:flex;gap:20px;font-size:13px;color:#c9c3dc}
-.hero{text-align:center;padding:95px 15px 85px;background:radial-gradient(ellipse at 50% 15%,#5431a0 0%,#211443 40%,#0c091b 78%)}
-.pill{display:inline-block;padding:9px 18px;border:1px solid #9472e7;border-radius:30px;color:#ddd0ff;font-size:13px;margin-bottom:28px}
-.hero h1{font-size:clamp(38px,7vw,68px);line-height:1.12;letter-spacing:-2px}
-.hero h1 span{color:#bd8cff}
-.hero p{max-width:600px;margin:22px auto;color:#c9c2d9;font-size:16px}
-.btn{display:inline-block;padding:14px 25px;border-radius:30px;background:linear-gradient(100deg,#a33cf5,#6357ff);font-weight:bold;margin:8px 5px;box-shadow:0 8px 30px #8b45ed35}
-.btn-outline{background:transparent;border:1px solid #9a7be4;box-shadow:none}
-section{padding:70px 0}
-.section-title{text-align:center;margin-bottom:35px}
-.section-title h2{font-size:32px}
-.section-title p{color:#aaa1c2;font-size:14px;margin-top:8px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:linear-gradient(145deg,#21183c,#151126);border:1px solid #ffffff15;border-radius:18px;padding:25px;transition:.2s}
-.card:hover{transform:translateY(-5px);border-color:#9569ed}
-.symbol{font-size:30px;margin-bottom:15px}
-.card h3{font-size:19px;margin-bottom:8px}
-.card p{color:#b8b0ca;font-size:14px}
-.tag{display:inline-block;margin-top:15px;color:#c59aff;font-size:12px}
-.about{background:#151026}
-.about-inner{text-align:center;max-width:700px;margin:auto}
-.about p{color:#c1b9d0;margin-top:15px}
-.cta{text-align:center;background:radial-gradient(ellipse at center,#392064,#100b20 75%)}
-footer{padding:25px;text-align:center;border-top:1px solid #ffffff15;color:#9990ae;font-size:13px}
-@media(max-width:700px){
- .links{display:none}
- .hero{padding:75px 12px}
- .grid{grid-template-columns:1fr}
- section{padding:55px 0}
- .section-title h2{font-size:27px}
-}
+:root{--bg:#0b0b0c;--panel:#141416;--panel2:#1b1a17;--gold:#d7b56d;--gold2:#f0d99c;--muted:#aaa7a0;--line:#302a20;--white:#f7f5ef}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font:15px/1.6 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b0b0ceF;border-bottom:1px solid #29251e;backdrop-filter:blur(14px)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:2px;font-size:20px}.brand span{color:var(--gold)}
+nav{display:flex;gap:22px;font-size:13px;color:#d1cec6}nav a:hover,.link:hover{color:var(--gold)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--gold);padding:8px 12px;border-radius:8px}
+.hero{padding:86px 0 68px;background:radial-gradient(ellipse at 75% 15%,#4b3a1d55,transparent 42%),linear-gradient(135deg,#0b0b0c,#12110f)}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:800;text-transform:uppercase}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.04;letter-spacing:-2px;margin:18px 0}h1 em{font-style:normal;color:var(--gold)}
+.lead{max-width:620px;color:#c2beb5;font-size:17px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:8px;font-weight:800;font-size:13px;border:1px solid var(--gold);transition:.2s}
+.primary{background:linear-gradient(135deg,var(--gold2),#b38b42);color:#17130b}.secondary{color:var(--gold)}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.hero-note{margin-top:50px;display:flex;gap:28px;flex-wrap:wrap;color:#aaa;font-size:12px}.hero-note b{color:var(--gold2);font-size:16px;display:block}
+section{padding:76px 0}.section-head{max-width:650px;margin-bottom:30px}.section-head h2{font-size:clamp(28px,4vw,42px);line-height:1.15;margin:10px 0}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:linear-gradient(145deg,#19191a,#111112);border:1px solid var(--line);border-radius:16px;padding:24px;min-height:220px;display:flex;flex-direction:column;align-items:flex-start}
+.card .icon{width:46px;height:46px;border:1px solid #6b542d;border-radius:12px;display:grid;place-items:center;color:var(--gold);font-size:21px;background:#2a2114;margin-bottom:17px}
+.card h3{font-size:21px;margin:0 0 7px}.card p{color:var(--muted);margin:0 0 18px}.card .link{color:var(--gold);font-size:13px;font-weight:800;margin-top:auto}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.product{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}.tag{font-size:10px;letter-spacing:1.5px;color:var(--gold);font-weight:800}.product h3{margin:9px 0 5px}.product p{color:var(--muted);font-size:13px;min-height:62px}.product a{display:inline-block;color:var(--gold);font-weight:800;font-size:12px;margin-top:8px}
+.band{background:linear-gradient(120deg,#211b11,#121212);border-block:1px solid #44351e}.band-inner{display:flex;justify-content:space-between;align-items:center;gap:25px}.band h2{margin:8px 0;font-size:clamp(24px,4vw,36px)}.band p{color:var(--muted);margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.step{border-left:2px solid var(--gold);padding:8px 18px}.step b{color:var(--gold);font-size:12px;letter-spacing:1px}.step h3{margin:6px 0}.step p{color:var(--muted);font-size:13px;margin:0}
+footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.notice{font-size:11px;color:#8d887e;margin-top:18px}
+@media(max-width:760px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:#101012;padding:18px 4%;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.grid,.products,.steps{grid-template-columns:1fr}.hero{padding:65px 0 48px}.band-inner{align-items:flex-start;flex-direction:column}section{padding:58px 0}}
 </style>
 </head>
 <body>
-<header>
-<div class="container">
-<nav>
-<a class="logo" href="#">DENZ<span>STORE.</span></a>
-<div class="links">
-<a href="#home">Home</a>
-<a href="#kategori">Kategori</a>
-<a href="#tentang">Tentang</a>
-<a href="#kontak">Kontak</a>
-</div>
-</nav>
-</div>
-</header>
-
-<main>
-<section class="hero" id="home">
-<div class="pill">✦ LEARN • CREATE • GROW</div>
-<h1>Build Your Digital<br><span>Future Today.</span></h1>
-<p>Temukan produk digital, materi edukasi, trading, dan panduan karier internasional untuk membantu perjalananmu berkembang.</p>
-<a class="btn" href="#kategori">Explore Products →</a>
-<a class="btn btn-outline" href="#tentang">Discover More</a>
-</section>
-
-<section id="kategori">
-<div class="container">
-<div class="section-title">
-<h2>Explore Categories</h2>
-<p>Satu platform untuk berbagai peluang dan pengetahuan.</p>
-</div>
+<header><div class="wrap nav"><a class="brand" href="#home">DENZ<span>.</span>STORE</a>
+<button class="menu" id="menuBtn" aria-label="Buka menu">MENU</button>
+<nav id="nav"><a href="#katalog">Katalog</a><a href="#freelance">Freelance</a><a href="#digital">Produk Digital</a><a href="#pembayaran">Pembayaran</a><a href="#career">LPK & Career Abroad</a><a href="#kontak">Kontak</a></nav></div></header>
+<main id="home">
+<section class="hero"><div class="wrap"><div class="eyebrow">Digital business · Learning · Career</div>
+<h1>BUILD YOUR FUTURE.<br><em>CREATE YOUR</em><br>OPPORTUNITY.</h1>
+<p class="lead">Satu tempat untuk menemukan peluang freelance, produk digital siap dikembangkan, serta informasi pelatihan dan karier perhotelan maupun kapal pesiar.</p>
+<div class="actions"><a class="btn primary" href="#katalog">JELAJAHI KATALOG ↗</a><a class="btn secondary" href="#kontak">KONSULTASI ADMIN</a></div>
+<div class="hero-note"><div><b>01</b> Freelance & skill</div><div><b>02</b> Digital products</div><div><b>03</b> Career pathways</div></div>
+</div></section>
+<section id="katalog"><div class="wrap"><div class="section-head"><div class="eyebrow">Explore the platform</div><h2>Temukan jalur yang tepat untukmu.</h2><p>Pilih kategori untuk melihat informasi, katalog, dan langkah berikutnya.</p></div>
+<div class="grid" id="freelance">
+<article class="card"><div class="icon">↗</div><h3>Join Freelance</h3><p>Temukan peluang freelance, panduan memulai dari HP, dan materi untuk membangun skill digital.</p><a class="link" href="#freelance-info">LIHAT CARA BERGABUNG →</a></article>
+<article class="card" id="digital"><div class="icon">▣</div><h3>Digital Product Bundle</h3><p>Jelajahi eBook, template, konten siap pakai, dan paket bundling produk digital.</p><a class="link" href="#produk">LIHAT KATALOG PRODUK →</a></article>
+<article class="card" id="lpk"><div class="icon">✦</div><h3>LPK & Career Abroad</h3><p>Satu pusat informasi pelatihan perhotelan dan kapal pesiar, persyaratan, proses pendaftaran, serta persiapan karier internasional.</p><a class="link" href="#career">JELAJAHI PROGRAM LPK →</a></article>
+</div></div></section>
+<section class="band" id="freelance-info"><div class="wrap"><div class="section-head"><div class="eyebrow">Start freelancing</div><h2>Mulai dari skill yang kamu punya.</h2><p>Kenali alur belajar dan persiapan sebelum bergabung. Peluang, tugas, komisi, dan ketentuan setiap komunitas atau mitra harus dibaca terlebih dahulu.</p></div>
+<div class="steps"><div class="step"><b>01 · EXPLORE</b><h3>Pilih bidang</h3><p>Kenali pekerjaan digital seperti editing video, desain sederhana, penulisan konten, dan promosi produk.</p></div><div class="step"><b>02 · LEARN</b><h3>Bangun skill</h3><p>Siapkan contoh portofolio, pelajari brief, dan latih komunikasi dengan calon klien.</p></div><div class="step"><b>03 · GET STARTED</b><h3>Konsultasi & bergabung</h3><p>Tanyakan mekanisme kerja, biaya jika ada, pembagian komisi, dan aturan komunitas sebelum memutuskan.</p></div></div>
+<div class="actions"><a class="btn primary" href="#kontak">TANYA JOIN FREELANCE ↗</a></div>
+</div></section>
+<section id="produk"><div class="wrap"><div class="section-head"><div class="eyebrow">Digital catalogue</div><h2>Digital products & bundles.</h2><p>Contoh kategori katalog. Harga bundle utama Rp49.000. Katalog lengkap berisi 284 baris tautan produk utama dan 10 tautan bonus belajar berdasarkan file sumber. Sebagian tautan memuat kumpulan aset dengan rentang nomor.</p></div>
+<div class="products">
+<article class="product"><div class="tag">BEST SELLER · DIGITAL BUNDLE</div><h3>700+ Digital Product Bundle</h3><p>Bundle digital dengan katalog produk, kumpulan template, eBook, video, worksheet, dan materi belajar. Daftar lengkap dikirim admin setelah pembayaran diverifikasi.</p><p class="notice">Katalog admin: 284 baris tautan produk utama + 10 tautan bonus belajar. Sebagian tautan mengarah ke kumpulan aset.</p>\n<div style="font-size:25px;font-weight:900;color:var(--gold2);margin:8px 0 2px">Rp49.000</div><a href="#pembayaran">PESAN SEKARANG →</a></article>
+<article class="product"><div class="tag">E-BOOK & GUIDE</div><h3>eBook & Panduan</h3><p>Panduan digital untuk belajar freelance, pengembangan diri, bisnis digital, dan persiapan karier.</p><a href="#kontak">TANYA PRODUK →</a></article>
+<article class="product"><div class="tag">TEMPLATES</div><h3>Template & Konten</h3><p>Template desain, materi promosi, dan ide konten untuk mendukung aktivitas digital.</p><a href="#kontak">TANYA PRODUK →</a></article>
+</div></div></section>
+<section id="pembayaran"><div class="wrap"><div class="section-head"><div class="eyebrow">Secure checkout</div><h2>Pembayaran praktis via QRIS.</h2><p>Metode pembayaran untuk 700+ Digital Product Bundle ditetapkan QRIS dengan harga Rp49.000.</p></div>
+<div class="card" style="min-height:0;max-width:680px">
+<div class="tag">CHECKOUT · QRIS ONLY</div>
+<h3>700+ Digital Product Bundle</h3>
+<div style="font-size:30px;font-weight:900;color:var(--gold2)">Rp49.000</div>
+<p>Pindai QRIS resmi di bawah ini menggunakan aplikasi pembayaran yang mendukung QRIS. Masukkan nominal <strong>Rp49.000</strong> dan pastikan nama merchant yang muncul adalah <strong>DENZ.STORE</strong> sebelum membayar.</p>
+<img src="assets/qris-denz-store.jpeg" alt="QRIS resmi DENZ.STORE" style="display:block;width:min(100%,390px);height:auto;margin:16px auto;background:#fff;border-radius:12px;padding:8px">
+<a class="btn primary" href="https://wa.me/40730994876?text=Halo%20DENZ.STORE%2C%20saya%20sudah%20melakukan%20pembayaran%20QRIS%20Rp49.000%20untuk%20700%2B%20Digital%20Product%20Bundle.%20Saya%20ingin%20mengirim%20bukti%20pembayaran." target="_blank" rel="noopener">KIRIM BUKTI PEMBAYARAN ↗</a>
+<p class="notice">QRIS statis: pembeli memasukkan nominal Rp49.000 secara manual. Setelah pembayaran diverifikasi, admin akan mengirimkan file katalog lengkap dan petunjuk akses melalui WhatsApp. Tidak perlu akun atau akses member.</p>
+</div></div></section>
+<section class="band" id="career"><div class="wrap"><div class="section-head"><div class="eyebrow">LPK & Career Abroad</div><h2>Prepare for an international career.</h2><p>Satu halaman untuk mengenal program pelatihan perhotelan dan kapal pesiar, mulai dari persiapan skill hingga konsultasi program.</p></div>
 <div class="grid">
-<div class="card">
-  <div class="symbol">📈</div>
-  <h3>Trading Education</h3>
-  <p>Belajar trading, strategi, analisis pasar, dan pengelolaan risiko.</p>
-  <span class="tag">EXPLORE CATEGORY →</span>
+<article class="card"><div class="icon">⌂</div><h3>Hospitality Training</h3><p>Informasi pelatihan housekeeping, kitchen, food & beverage, front office, dan bidang hospitality lainnya. Detail program, biaya, durasi, serta persyaratan akan ditampilkan sesuai lembaga penyelenggara.</p><a class="link" href="#kontak">KONSULTASI PERHOTELAN →</a></article>
+<article class="card"><div class="icon">≈</div><h3>Cruise Ship Training</h3><p>Informasi departemen kapal pesiar, posisi pekerjaan, persiapan bahasa Inggris, dokumen, dan jalur karier. Persyaratan dan proses mengikuti lowongan serta penyelenggara terkait.</p><a class="link" href="#kontak">KONSULTASI KAPAL PESIAR →</a></article>
 </div>
-
-<div class="card">
-  <div class="symbol">💻</div>
-  <h3>Freelance DENZ STORE X HANRA COMMUNITY</h3>
-  <p>Panduan freelance, digital marketing, dan membangun bisnis online.</p>
-  <span class="tag">EXPLORE CATEGORY →</span>
-</div>
-
-<div class="card">
-  <div class="symbol">📚</div>
-  <h3>Bundle Digital Products</h3>
-  <p>Kumpulan ebook, templates, dan digital business bundle.</p>
-  <span class="tag">EXPLORE CATEGORY →</span>
-</div>
-
-<div class="card">
-  <div class="symbol">🌍</div>
-  <h3>Career Abroad</h3>
-  <p>Informasi kerja Eropa, LPK Hospitality,dan kapal pesiar.</p>
-  <span class="tag">EXPLORE CATEGORY →</span>
-</div>
-
-</div>
-</div>
-</div>
-</section>
-
-<section class="about" id="tentang">
-<div class="container about-inner">
-<div class="pill">ABOUT DENZ STORE</div>
-<h2>Knowledge. Opportunity. Growth.</h2>
-<p>DENZ STORE by Deni Saputra hadir sebagai platform untuk berbagi pengetahuan, produk digital, dan sumber belajar yang membantu siapa saja mengembangkan potensi di era digital.</p>
-</div>
-</section>
-
-<section class="cta" id="kontak">
-<div class="container">
-<h2>Ready to Start Your Journey?</h2>
-<p style="color:#c5bbd8;margin:12px 0 20px">Your next opportunity starts with the right knowledge.</p>
-<a class="btn" href="#kategori">Explore DENZ STORE →</a>
-</div>
-</section>
+<div class="steps" style="margin-top:22px"><div class="step"><b>STEP 01</b><h3>Kenali program</h3><p>Pilih jalur perhotelan atau kapal pesiar sesuai minat dan pengalaman.</p></div><div class="step"><b>STEP 02</b><h3>Persiapkan diri</h3><p>Pelajari skill, bahasa Inggris, dokumen, dan kriteria yang diperlukan.</p></div><div class="step"><b>STEP 03</b><h3>Konsultasi & verifikasi</h3><p>Periksa legalitas lembaga, rincian biaya, kontrak, dan proses rekrutmen sebelum mendaftar.</p></div></div>
+<p class="notice">Informasi program dan peluang kerja bukan jaminan penerimaan atau penempatan. Selalu verifikasi lembaga, kontrak, biaya, dan persyaratan resmi sebelum melakukan pembayaran.</p>
+</div></section>
+<section id="kontak"><div class="wrap"><div class="section-head"><div class="eyebrow">Let's connect</div><h2>Mulai langkah pertamamu.</h2><p>Hubungi admin DENZ.STORE untuk informasi katalog, freelance, dan program pelatihan.</p></div>
+<div class="actions"><a class="btn primary" id="waLink" href="#" target="_blank" rel="noopener">CHAT WHATSAPP ADMIN ↗</a><a class="btn secondary" href="#home">KEMBALI KE ATAS ↑</a></div>
+<p class="notice">Catatan: Informasi peluang kerja dan pelatihan bukan jaminan penerimaan atau penempatan. Selalu verifikasi lembaga, kontrak, biaya, dan persyaratan resmi sebelum melakukan pembayaran.</p>
+</div></section>
 </main>
-
-<footer>
-© 2026 DENZ STORE by Deni Saputra. All Rights Reserved.
-</footer>
-
+<footer><div class="wrap foot"><div><strong class="brand">DENZ<span>.</span>STORE</strong><div>Digital opportunities. Real skills. New directions.</div></div><div>© 2026 DENZ.STORE · All rights reserved.</div></div></footer>
 <script>
-const checkoutButton = document.createElement("button");
-
-checkoutButton.textContent = "TEST PAYMENT — Rp50.000";
-checkoutButton.className = "btn";
-checkoutButton.style.margin = "20px auto";
-checkoutButton.style.display = "block";
-
-document.querySelector("footer").after(checkoutButton);
-
-checkoutButton.addEventListener("click", async () => {
-  checkoutButton.disabled = true;
-  checkoutButton.textContent = "Memproses pembayaran...";
-
-  try {
-    const response = await fetch(
-      "/.netlify/functions/create-transaction",
-      {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({
-          productId: "ebook"
-        })
-      }
-    );
-
-    const result = await response.json();
-
-    if (!response.ok || !result.redirect_url) {
-  throw new Error(result.message || "Checkout gagal");
-}
-
-window.location.href = result.redirect_url;
-  } catch (error) {
-    alert(error.message || "Pembayaran gagal"); Silakan coba lagi.");
-    checkoutButton.disabled = false;
-    checkoutButton.textContent = "TEST PAYMENT—Rp50.000";
-  }
-});
+const ADMIN_WHATSAPP = "40730994876"; // WhatsApp admin DENZ.STORE
+const msg = encodeURIComponent("Halo DENZ.STORE, saya ingin memesan 700+ Digital Product Bundle seharga Rp49.000. Mohon info cara pembayaran dan akses produk.");
+const wa = document.getElementById("waLink");
+if (ADMIN_WHATSAPP) wa.href = `https://wa.me/${ADMIN_WHATSAPP}?text=${msg}`;
+else { wa.href = "https://wa.me/?text=" + msg; wa.title = "Nomor admin perlu diatur sebelum website digunakan"; }
+document.getElementById("menuBtn").addEventListener("click",()=>document.getElementById("nav").classList.toggle("open"));
+document.querySelectorAll("#nav a").forEach(a=>a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open")));
 </script>
-</body>
-</html>
+
+<section id="akses-produk" class="section">
+  <div class="container">
+    <h2>Akses Produk Digital</h2>
+    <p>Setelah melakukan pembayaran Rp49.000, kirim bukti pembayaran melalui WhatsApp. Admin DENZ.STORE akan memeriksa pembayaran dan mengirimkan tautan download produk secara langsung.</p>
+    <a class="btn" href="https://wa.me/40730994876?text=Halo%20DENZ.STORE%2C%20saya%20sudah%20melakukan%20pembayaran%20Bundle%20700%2B%20sebesar%20Rp49.000.%20Berikut%20bukti%20pembayaran%3A">Kirim Bukti Pembayaran</a>
+  </div>
+</section>
+
+</body></html>
